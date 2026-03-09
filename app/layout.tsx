@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Plus_Jakarta_Sans, Fraunces, JetBrains_Mono } from 'next/font/google'
+import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
 const jakarta = Plus_Jakarta_Sans({
@@ -32,6 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${jakarta.variable} ${fraunces.variable} ${jetbrains.variable}`}>
       <body className="bg-mpesa-slate-light text-mpesa-dark antialiased">
         {children}
+        <Analytics />
       </body>
     </html>
   )
